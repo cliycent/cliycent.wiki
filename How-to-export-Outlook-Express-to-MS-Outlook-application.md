@@ -40,7 +40,7 @@ Keeping in mind the drawbacks of the manual process, we would like to recommend 
 4.	Set an Output destination to save PST file
 5.	Click on the Convert Now button
 
-**Conclusion **
+**Conclusion**
 
 The above blog will surely help you to transfer Outlook Express data to MS Outlook in a simplified manner as the tool is well-tested by the professionals to provide you quality results with safety of your data. You are advised to check the free version of the application to know its complete working.
 
