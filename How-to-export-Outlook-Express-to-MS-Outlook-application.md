@@ -8,7 +8,7 @@ Moving from Outlook Express to MS Outlook seems to be very common nowadays among
 
 Outlook Express is an email client supported by Microsoft. It helps you to send and receive messages and manage your mailbox items. All the database of the use including emails, attachments, contacts, notes, calendars are saved in DBX file format. The default folders are Inbox.dbx, Sent Items.dbx, Outbox.dbx etc.  
 
-**Microsoft Outlook **
+**Microsoft Outlook**
 
 Outlook is a personal information manager designed by Microsoft. You don’t need to purchase Outlook separately as it comes with MS Office Suite. You can add multiple accounts in an easy manner. Not only emailing but also Outlook provides you the facility of calendar, task management, note making, journal creation etc. The entire database is stored in PST file format.
 
